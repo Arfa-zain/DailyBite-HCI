@@ -16,7 +16,7 @@ This repository contains the documentation and design work for our **Human-Compu
 | Platform | Link |
 |---|---|
 | Web | [DailyBite Web Screens](https://www.figma.com/design/iOR4nVH1DphuPq9ZlEjece/web--screens?node-id=0-1&p=f&t=wsMZ5IKMfSqvgxVN-0) |
-| Mobile | [Add mobile Figma link] |
+| Mobile | [mobile Figma link](https://www.figma.com/design/zjeoYotJ6bzMsATup2chgH/HCI-APP-Prototype?node-id=0-1&p=f&t=VIEeAz3vVyfnDaau-0) |
 
 ## Key Features
 

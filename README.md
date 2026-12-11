@@ -5,9 +5,7 @@
 ### A smart meal planner that turns *"what should I cook today?"* into a plan, a shopping list and a healthier week.
 
 [![Web Prototype](https://img.shields.io/badge/Figma-Web_Prototype-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/iOR4nVH1DphuPq9ZlEjece/web--screens?node-id=0-1&p=f&t=wsMZ5IKMfSqvgxVN-0)
-<!-- Add your mobile Figma link below, then remove the arrows around this line:
-[![Mobile Prototype](https://img.shields.io/badge/Figma-Mobile_Prototype-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](ADD_MOBILE_FIGMA_LINK_HERE)
--->
+[![Mobile Prototype](https://img.shields.io/badge/Figma-Mobile_Prototype-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/zjeoYotJ6bzMsATup2chgH/HCI-APP-Prototype?node-id=0-1&p=f&t=VIEeAz3vVyfnDaau-0)
 ![Course](https://img.shields.io/badge/Course-Human--Computer_Interaction-4A2545?style=for-the-badge)
 ![Platforms](https://img.shields.io/badge/Platforms-Mobile_%7C_Web-F2785C?style=for-the-badge)
 
@@ -162,6 +160,7 @@ Testing covered both the mobile app and the web version. Six issues were found a
 | Platform | Link |
 |---|---|
 | 🌐 Web (user and admin) | [Open in Figma](https://www.figma.com/design/iOR4nVH1DphuPq9ZlEjece/web--screens?node-id=0-1&p=f&t=wsMZ5IKMfSqvgxVN-0) |
+| 📱 Mobile app | [Open in Figma](https://www.figma.com/design/zjeoYotJ6bzMsATup2chgH/HCI-APP-Prototype?node-id=0-1&p=f&t=VIEeAz3vVyfnDaau-0) |
 
 ## 📂 Repository Structure
 
